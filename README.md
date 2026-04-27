@@ -1,6 +1,6 @@
-# Hola, soy Pedro Martí López 👋
+# Hola, mi nombre es Pedro Martí 👋
 
-**Técnico en Operación de Sistemas Informáticos** · Almería, España
+**Ayudante Técnico en Operaciónes de Sistemas Informáticos** · Almería, España
 
 Profesional con más de 30 años de experiencia en **transporte, logística y comercio internacional**, en transición hacia el sector IT con formación técnica especializada en ciberseguridad, administración de sistemas y automatización.
 
@@ -10,8 +10,8 @@ Profesional con más de 30 años de experiencia en **transporte, logística y co
 
 - 🎓 Estudiante del certificado **IFCT0210 – Operación de Sistemas Informáticos** (Almería)
 - 🔐 Interés principal: **ciberseguridad ofensiva y defensiva**, análisis de vulnerabilidades y SIEM
-- 🐧 Entorno de trabajo: laboratorio virtualizado con **Kali Linux, Ubuntu, Metasploitable3 y Windows 10** sobre VirtualBox
-- 🌍 Idiomas: Catalán (nativo) · Español · Francés · Italiano · Inglés
+- 🐧 Entorno de trabajo: laboratorio virtualizado con **Kali Linux, Ubuntu, Metasploitable3 y Windows 10/11** sobre VirtualBox y en principal
+- 🌍 Idiomas: Catalán (nativo) · Español · Francés · Italiano · Inglés A2
 - 📜 Acreditación de unidades de competencia – **Junta de Andalucía** (enero 2026)
 
 ---
